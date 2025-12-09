@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MyCompany – Modern Web Solutions</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons (optional but nice) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary-color: #0d6efd;
+      --light-bg: #f5f7fb;
+    }
+
+    body {
+      padding-top: 72px; /* space for fixed navbar */
+      background-color: var(--light-bg);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    /* Navbar */
+    .navbar-brand {
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+
+    .nav-link {
+      font-weight: 500;
+    }
+
+    .nav-link.active {
+      color: #fff !important;
+    }
+
+    /* Hero */
+    .hero-section {
+      min-height: 80vh;
+      display: flex;
+      align-items: center;
+      background: radial-gradient(circle at top left, #0d6efd1a, transparent 60%),
+                  radial-gradient(circle at bottom right, #6610f21a, transparent 60%);
+    }
+
+    .hero-card {
+      background: #ffffff;
+      border-radius: 18px;
+      box-shadow: 0 18px 45px rgba(15, 23, 42, 0.12);
+      padding: 2.5rem;
+    }
+
+    .badge-soft {
+      background: rgba(13, 110, 253, 0.08);
+      color: var(--primary-color);
+      border-radius: 999px;
+      padding: 0.35rem 0.9rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .hero-title {
+      font-size: 2.6rem;
+      font-weight: 800;
+      line-height: 1.15;
+    }
+
+    .hero-subtitle {
+      font-size: 1.02rem;
+      color: #6c757d;
+    }
+
+    .btn-pill {
+      border-radius: 999px;
+      padding-inline: 1.4rem;
+      padding-block: 0.7rem;
+      font-weight: 600;
+    }
+
+    .hero-metrics {
+      font-size: 0.95rem;
+      color: #6c757d;
+    }
+
+    .hero-metrics strong {
+      font-size: 1.1rem;
+      color: #212529;
+    }
+
+    /* Section titles */
+    .section-title {
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      font-size: 0.9rem;
+      color: #6c757d;
+    }
+
+    .section-heading {
+      font-weight: 700;
+      font-size: 1.7rem;
+    }
+
+    /* Feature cards */
+    .feature-card {
+      border: none;
+      border-radius: 18px;
+      padding: 1.5rem;
+      background: #ffffff;
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+      transition: transform 0.17s ease, box-shadow 0.17s ease, translate 0.17s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+    }
+
+    .feature-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(13, 110, 253, 0.09);
+      color: var(--primary-color);
+      margin-bottom: 0.75rem;
+    }
+
+    /* Stats strip */
+    .stats-strip {
+      background: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 16px 40px rgba(15, 23, 42, 0.09);
+      padding: 1.2rem 1.8rem;
+      margin-top: 2.5rem;
+    }
+
+    .stat-item h5 {
+      margin-bottom: 0;
+      font-weight: 700;
+    }
+
+    .stat-item span {
+      font-size: 0.82rem;
+      color: #6c757d;
+    }
+
+    /* Footer */
+    footer {
+      background: #111827;
+      color: #9ca3af;
+    }
+
+    footer p {
+      margin-bottom: 0;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: #e5e7eb;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">MyCompany</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+          <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+            <a href="contact.html" class="btn btn-primary btn-sm btn-pill">
+              Get a Quote
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="row gy-4 align-items-center">
+        <div class="col-lg-6">
+          <div class="hero-card">
+            <span class="badge-soft mb-3">Modern • Responsive • Professional</span>
+            <h1 class="hero-title mb-3">
+              We craft clean &amp; responsive web experiences.
+            </h1>
+            <p class="hero-subtitle mb-4">
+              MyCompany helps you turn ideas into fast, elegant and user-friendly digital products using
+              modern web technologies and thoughtful design.
+            </p>
+            <div class="d-flex flex-wrap gap-2 mb-4">
+              <a href="contact.html" class="btn btn-primary btn-pill">
+                <i class="bi bi-lightning-charge-fill me-1"></i> Start a Project
+              </a>
+              <a href="about.html" class="btn btn-outline-secondary btn-pill">
+                Learn more
+              </a>
+            </div>
+            <div class="hero-metrics d-flex flex-wrap gap-4">
+              <div>
+                <strong>25+ projects</strong><br>
+                delivered with consistent quality.
+              </div>
+              <div>
+                <strong>100% responsive</strong><br>
+                across mobile, tablet &amp; desktop.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6 text-center">
+          <!-- Simple illustration using cards -->
+          <div class="row g-3 justify-content-center">
+            <div class="col-10 col-sm-8">
+              <div class="card border-0 shadow-sm rounded-4 mb-3">
+                <div class="card-body text-start p-3">
+                  <span class="badge bg-primary-subtle text-primary mb-2">Dashboard</span>
+                  <h6 class="mb-2">Project overview</h6>
+                  <div class="progress mb-2" style="height: 6px;">
+                    <div class="progress-bar" style="width: 72%;"></div>
+                  </div>
+                  <small class="text-muted">Clean UI with meaningful metrics.</small>
+                </div>
+              </div>
+            </div>
+            <div class="col-10 col-sm-8">
+              <div class="card border-0 shadow-sm rounded-4">
+                <div class="card-body text-start p-3">
+                  <h6 class="mb-2">Client feedback</h6>
+                  <div class="d-flex align-items-center">
+                    <i class="bi bi-chat-left-quote fs-4 me-2 text-primary"></i>
+                    <small class="text-muted">“Fast, responsive and easy to work with.”</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats strip -->
+      <div class="stats-strip mt-4">
+        <div class="row text-center text-md-start">
+          <div class="col-md-4 stat-item mb-3 mb-md-0">
+            <h5>Fast turnaround</h5>
+            <span>Optimized build &amp; delivery pipelines.</span>
+          </div>
+          <div class="col-md-4 stat-item mb-3 mb-md-0">
+            <h5>Pixel-perfect layouts</h5>
+            <span>Consistent spacing, typography &amp; colors.</span>
+          </div>
+          <div class="col-md-4 stat-item">
+            <h5>Mobile-first</h5>
+            <span>Designed to look great on any device.</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Services / Features -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row justify-content-between align-items-end mb-4">
+        <div class="col-md-7">
+          <p class="section-title mb-1">Services</p>
+          <h2 class="section-heading mb-2">What we can help you build</h2>
+          <p class="text-muted mb-0">
+            From landing pages to full-scale web applications, we focus on clarity, performance and
+            delightful user experiences.
+          </p>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="feature-card h-100">
+            <div class="feature-icon">
+              <i class="bi bi-window-sidebar"></i>
+            </div>
+            <h5 class="mb-2">Responsive Websites</h5>
+            <p class="text-muted mb-3">
+              Clean, mobile-first layouts built with Bootstrap 5 and modern HTML5 best practices.
+            </p>
+            <ul class="text-muted small mb-0">
+              <li>Landing pages &amp; portfolios</li>
+              <li>Corporate and product sites</li>
+              <li>Blog-style layouts</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="feature-card h-100">
+            <div class="feature-icon">
+              <i class="bi bi-grid-1x2"></i>
+            </div>
+            <h5 class="mb-2">UI Prototyping</h5>
+            <p class="text-muted mb-3">
+              Rapid prototypes to validate ideas before investing in full-scale development.
+            </p>
+            <ul class="text-muted small mb-0">
+              <li>Reusable Bootstrap components</li>
+              <li>Consistent design systems</li>
+              <li>Iterative feedback loops</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="feature-card h-100">
+            <div class="feature-icon">
+              <i class="bi bi-gear-fill"></i>
+            </div>
+            <h5 class="mb-2">Performance &amp; Cleanup</h5>
+            <p class="text-muted mb-3">
+              We refactor messy layouts into structured, maintainable and scalable front-ends.
+            </p>
+            <ul class="text-muted small mb-0">
+              <li>Semantic HTML structure</li>
+              <li>Clean, readable CSS</li>
+              <li>Optimized for speed</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-5">
+    <div class="container">
+      <div class="rounded-4 p-4 p-md-5 bg-dark text-white d-flex flex-column flex-md-row align-items-center justify-content-between">
+        <div class="mb-3 mb-md-0">
+          <h3 class="mb-2">Ready to ship your next interface?</h3>
+          <p class="mb-0 text-white-50">
+            Tell us what you’re building and we’ll help you design a clean, responsive layout around it.
+          </p>
+        </div>
+        <a href="contact.html" class="btn btn-light btn-pill mt-2 mt-md-0">
+          Contact us
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-4 mt-3">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <p>&copy; 2025 MyCompany. All rights reserved.</p>
+      <div class="d-flex gap-3">
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
